@@ -57,8 +57,8 @@ document.addEventListener("DOMContentLoaded", () => {
   onScroll();
 
   /* ===== SWARM ===== */
-  const TEXT = ".chip,h1,.lead,h2,.about .cols p,.contact p";
-  const SEL = ".chip,h1,.lead,.actions,.photo,h2,.about .cols p,.edu li,.p,.steps>li,.tagwrap,.contact p,.links a";
+  const TEXT = ".mega,.chip,.hello,h1,.slogan,.lead,h2,.about .cols p,.contact p,.eyebrow,.approach-card h3,.approach-card p";
+  const SEL = ".mega,.chip,.hello,h1,.slogan,.lead,.actions,.photo,h2,.about .cols p,.edu li,.p,.stats li,.steps>li,.tagwrap,.contact p,.links a,.eyebrow,.approach-card";
   const wrapChars = (el) => {
     const out = [];
     const walk = (n) => [...n.childNodes].forEach((k) => {
@@ -85,7 +85,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const layer = document.createElement("div");
   layer.className = "sw"; layer.setAttribute("aria-hidden", "true");
   document.body.append(layer);
-  const WHO = [["Adrian", "#e3bf6a", "#241a00"], ["Barista", "#c8553d", "#fff"], ["Kode", "#5fa08a", "#06281e"], ["Kopi", "#9a6b3f", "#fff"]];
+  const WHO = [["Adrian", "#ff5a36", "#fff"], ["Barista", "#f4f1ec", "#111"], ["Kode", "#4da3ff", "#04203d"], ["Kopi", "#ffb199", "#3a1206"]];
   const cs = WHO.slice(0, innerWidth < 700 ? 2 : 4).map(([name, col, tx], i) => {
     const el = document.createElement("div");
     el.className = "sw-c"; el.style.setProperty("--c", col); el.style.setProperty("--t", tx);

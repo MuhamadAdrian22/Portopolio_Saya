@@ -1,129 +1,510 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#14110f">
-<meta name="description" content="Portofolio Muhamad Adrian, mahasiswa Teknik Informatika Universitas Pamulang yang berfokus pada pengembangan web.">
-<title>Portofolio | Muhamad Adrian</title>
-<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style_muhamadadrian.css">
-<script src="script_muhamadadrian.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="description" content="Portofolio Muhamad Adrian — mahasiswa Teknik Informatika yang tertarik pada web development, sistem informasi, dan pengembangan perangkat lunak.">
+
+  <title>Portofolio | Muhamad Adrian</title>
+
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var tema = localStorage.getItem("tema");
+      if (tema) document.documentElement.dataset.theme = tema;
+    } catch (e) {}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@1&family=Instrument+Sans:wght@400;500;600&display=swap"
+  >
+
+  <link rel="stylesheet" href="style_muhamadadrian.css">
+  <script src="script_muhamadadrian.js" defer></script>
 </head>
+
 <body>
-<header class="top">
-  <a class="logo" href="#home">Muhamad Adrian</i></a>
-  <nav id="nav" aria-label="Navigasi utama">
-    <a href="#tentang">Tentang</a><a href="#pendidikan">Pendidikan</a><a href="#proyek">Proyek</a><a href="#alur">Pengalaman</a><a href="#skill">Keahlian</a><a href="#kontak">Kontak</a>
-  </nav>
-  <div class="tools">
-    <button class="mode" id="mode" type="button" aria-label="Ganti tema terang atau gelap">🌓</button>
-    <button class="burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">Menu</button>
-  </div>
-</header>
 
-<main>
-<section class="hero" id="home">
-  <div class="hero-text">
-    <p class="chip">Halo, saya Muhamad Adrian</p>
-    <h1>Menyeduh kopi di pagi hari, menulis kode di malam hari.</h1>
-    <p class="lead">Mahasiswa Teknik Informatika Universitas Pamulang, lulusan SMA yang kuat di bidang Teknologi Informasi. Pengalaman di industri F&amp;B dan event mengasah kerja tim, komunikasi, dan adaptasi. Saya ingin bekerja di bidang IT.</p>
-    <div class="actions"><a class="btn main" href="#proyek">Lihat proyek</a><a class="btn" href="#kontak">Hubungi saya</a></div>
-  </div>
-  <figure class="photo"><img src="images/Potosaya.jpeg" alt="Foto Muhamad Adrian" fetchpriority="high"></figure>
-</section>
+  <!-- NAVIGASI -->
+  <header class="top">
+    <a class="logo" href="#home">Muhamad Adrian<i>+</i></a>
 
-<section id="tentang" class="about">
-  <h2>Tentang saya</h2>
-  <div class="cols">
-    <p>Mahasiswa Teknik Informatika Universitas Pamulang (2023 - sekarang) yang berfokus pada pengembangan web dan sistem informasi. Terbiasa membangun aplikasi berbasis PHP dan MySQL dengan antarmuka HTML, CSS, dan JavaScript.</p>
-    <p>Pengalaman di industri F&amp;B dan event melatih kerja tim, komunikasi, ketelitian, serta ketahanan menghadapi target dan deadline. Saya terbuka untuk kesempatan magang atau posisi entry-level.</p>
-  </div>
-</section>
+    <nav id="nav" aria-label="Navigasi utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#pendidikan">Pendidikan</a>
+      <a href="#pendekatan">Pendekatan</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#alur">Pengalaman</a>
+      <a href="#skill">Keahlian</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
 
-<section id="pendidikan">
-  <h2>Pendidikan</h2>
-  <ul class="edu">
-    <li><time>2023 - sekarang</time><h3>Universitas Pamulang</h3><p>Teknik Informatika</p></li>
-    <li><time>2018 - 2021</time><h3>SMAN 57 Jakarta</h3><p>Ilmu Pengetahuan Sosial</p></li>
-  </ul>
-</section>
+    <div class="tools">
+      <button
+        class="mode"
+        id="mode"
+        type="button"
+        aria-label="Ganti tema terang atau gelap"
+      >◐</button>
 
-<section id="proyek">
-  <h2>Proyek</h2>
-  <div class="bento">
-    <article class="p big">
-      <img src="images/Dakara.png" alt="Tampilan aplikasi inventory" loading="lazy">
-      <div><h3>Aplikasi Inventory</h3>
-      <p>Saya membuat aplikasi inventory ini untuk mengatasi permasalahan stok barang di sebuah coffee shop.</p><small>PHP, CSS, JavaScript, MySQL</small></div>
-    </article>
-    <article class="p">
-      <img src="images/Spk.png" alt="Tampilan sistem pendukung keputusan karyawan terbaik" loading="lazy">
-      <div><h3>SPK Karyawan Terbaik</h3><p>Sistem pendukung keputusan berbasis kriteria untuk membantu menentukan karyawan terbaik secara objektif.</p><small>PHP, CSS, JavaScript</small></div>
-    </article>
-    <article class="p">
-      <img src="images/Signature%20english.png" alt="Tampilan website company profile" loading="lazy">
-      <div><h3>Company Profile</h3><p>Saya membuat website ini untuk tugas pengabdian kepada masyarakat di kampus saya.</p><small>HTML, CSS, JavaScript</small></div>
-    </article>
-    <article class="p wide">
-      <img src="images/web.png" alt="Tampilan website pribadi" loading="lazy">
-      <div><h3>Website Pribadi</h3><p>Saya membuat website pribadi ini untuk mengasah dan memperdalam ilmu pemrograman saya.</p><small>HTML, CSS, JavaScript</small></div>
-    </article>
-     <article class="p">
-      <img src="images/AI.png" alt="Tampilan AI Agent" loading="lazy">
-      <div><h3>AI Intergrasi HUB</h3><p>Saya membuat AI Agent ini untuk belajar perkembangan AI. (Masih tahap pengembangan)</p><small>HTML, CSS, OLLAMA, PYTHON, API KEY</small></div>
-    </article>
-     <article class="p">
-      <img src="images/penggaduan.png" alt="Tampilan Sistem pengaduan RT" loading="lazy">
-      <div><h3>Sistem Penggaduan Warga</h3><p>Saya membuat aplkasi pengaduan berbasis web menggunakan metode Naive Baiyes untuk skripsi saya. (Masih tahap Pengembangan)</p><small>HTML, CSS, JS, MySQL.</small></div>
-    </article>
-     <article class="p wide">
-      <img src="images/kostku.png" alt="Tampilan website Kostku" loading="lazy">
-      <div><h3>Website Pencarian Kost</h3><p>Saya membuat website Kostku ini untuk mengasah dan memperdalam ilmu pemrograman saya. dan mungkin suatu saat akan berguna kita dibutuhkan (Masih tahap Pengembangan).</p><small>PHP, CSS, JavaScript, MySQL.</small></div>
-    </article>
-  </div>
-</section>
+      <button
+        class="burger"
+        id="burger"
+        type="button"
+        aria-label="Buka menu"
+        aria-expanded="false"
+        aria-controls="nav"
+      >Menu</button>
+    </div>
+  </header>
 
-<section id="alur">
-  <h2>Pekerjaan non-IT</h2>
-  <ol class="steps">
-    <li><time>2022 - 2023</time><div class="job"><img src="images/Pizza.jpeg" alt="Suasana kerja di Pizza Cartel" loading="lazy"><div>
-      <h3>Pizza Cartel</h3>
-      <ul class="pts"><li>Bertanggung jawab penuh dalam persiapan dan proses produksi pizza.</li><li>Beradaptasi dengan lingkungan kerja yang dinamis dan berkolaborasi secara efektif dengan tim.</li></ul>
-      <ul class="mini"><li>Baker</li><li>Responsibility</li><li>Beradaptasi</li></ul></div></div></li>
-    <li><time>2023 - 2024</time><div class="job"><img src="images/asia.jpg" alt="Kegiatan event bersama Activate Asia" loading="lazy"><div>
-      <h3>Activate Asia</h3>
-      <ul class="pts"><li>Bekerja sama dalam tim untuk memastikan kelancaran event.</li><li>Mengejar target dan deadline yang telah ditentukan.</li></ul>
-      <ul class="mini"><li>Work Team</li><li>Sales</li><li>Target</li></ul></div></div></li>
-    <li><time>2024 - sekarang</time><div class="job"><img src="images/dakara1.jpeg" alt="Suasana kerja di Dakara Coffee and Tea" loading="lazy"><div>
-      <h3>Dakara Coffee and Tea</h3>
-      <ul class="pts"><li>Bertanggung jawab atas operasional harian kedai kopi.</li><li>Menguasai berbagai metode brewing, dari manual brew (V60, Japanese, Vietnam drip) hingga espresso.</li></ul>
-      <ul class="mini"><li>Calibration</li><li>Manual Brew</li><li>Latte art</li></ul></div></div></li>
-  </ol>
-</section>
+  <main>
 
-<section id="skill">
-  <h2>Keahlian</h2>
-  <ul class="tags">
-    <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>PHP</li><li>SQL</li><li>MySQL</li><li>Git dan GitHub</li><li>VS Code</li><li>XAMPP</li><li>Desain responsif</li>
-  </ul>
-</section>
+    <!-- HERO -->
+    <section class="hero" id="home">
 
-<section id="kontak" class="contact">
-  <h2>Tertarik bekerja sama?</h2>
-  <p>Hubungi saya lewat salah satu kanal ini.</p>
-  <div class="links">
-    <a href="https://wa.me/6289618746710?text=Halo%2C%20dengan%20Adrian%3F" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-    <a href="mailto:adrianmuhamad499@gmail.com">Email</a>
-    <a href="https://github.com/MuhamadAdrian22" target="_blank" rel="noopener noreferrer">GitHub</a>
-    <a href="https://www.linkedin.com/in/muhamad-adrian-8762892b7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    <a href="https://muhamadadrian22.github.io/Profil-Pribadi-1.1/" target="_blank" rel="noopener noreferrer">Presentasiku</a>
-  </div>
-</section>
-</main>
-<footer>© <span id="yr"></span> Muhamad Adrian. Dibuat pada Desember 2026.</footer>
+      <span class="mega" aria-hidden="true">PORTFOLIO</span>
+
+      <div class="hero-text">
+        <p class="chip">Halo, saya Muhamad Adrian</p>
+
+        <h1>Menyeduh kopi di pagi hari, menulis kode di malam hari.</h1>
+
+        <p class="lead">
+          Saya Muhamad Adrian, mahasiswa Teknik Informatika yang tertarik pada
+          web development dan pengembangan perangkat lunak. Saya senang
+          mengubah ide dan kebutuhan sehari-hari menjadi solusi digital,
+          sambil terus belajar melalui proyek yang saya kerjakan.
+        </p>
+
+        <p class="availability"><span class="availability-dot" aria-hidden="true"></span> Terbuka untuk peluang belajar dan kolaborasi</p>
+
+        <div class="actions">
+          <a class="btn main" href="#proyek">Lihat proyek</a>
+          <a class="btn" href="#kontak">Hubungi saya</a>
+        </div>
+      </div>
+
+      <figure class="photo">
+        <img
+          src="images/saya.png"
+          alt="Foto Muhamad Adrian"
+          fetchpriority="high"
+        >
+      </figure>
+
+    </section>
+
+    <!-- TENTANG SAYA -->
+    <section id="tentang" class="about">
+
+      <h2>Tentang saya</h2>
+
+      <div class="cols">
+        <p>
+          Saat ini saya menempuh pendidikan S-1 Teknik Informatika di
+          Universitas Pamulang. Ketertarikan saya berada pada pengembangan
+          website dan sistem informasi, terutama bagaimana sebuah aplikasi
+          dapat membantu pekerjaan menjadi lebih teratur dan mudah digunakan.
+        </p>
+
+        <p>
+          Saya mempelajari dan menggunakan HTML, CSS, JavaScript, PHP, dan
+          MySQL dalam beberapa proyek. Pengalaman bekerja di bidang F&amp;B
+          dan event juga mengajarkan saya untuk berkomunikasi dengan baik,
+          bekerja sama, teliti, dan tetap tenang saat menghadapi kesibukan.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- PENDEKATAN -->
+    <section id="pendekatan" class="approach">
+      <p class="eyebrow">CARA SAYA BERKEMBANG</p>
+      <h2>Dari rasa ingin tahu menjadi sesuatu yang bisa digunakan.</h2>
+      <div class="approach-grid">
+        <article class="approach-card">
+          <span class="approach-number">01</span>
+          <h3>Memahami kebutuhan</h3>
+          <p>Saya berusaha memahami masalah dan tujuan sebelum menentukan bentuk solusi yang akan dibuat.</p>
+        </article>
+        <article class="approach-card">
+          <span class="approach-number">02</span>
+          <h3>Membangun dan mencoba</h3>
+          <p>Saya belajar dengan praktik langsung, menyusun fitur, mencoba alur, lalu memperbaiki bagian yang belum berjalan sesuai harapan.</p>
+        </article>
+        <article class="approach-card">
+          <span class="approach-number">03</span>
+          <h3>Terus menyempurnakan</h3>
+          <p>Bagi saya, proyek tidak berhenti saat halaman selesai dibuat. Pengalaman pengguna, kerapian, dan keamanan juga perlu diperhatikan.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PENDIDIKAN -->
+    <section id="pendidikan">
+
+      <h2>Pendidikan</h2>
+
+      <ul class="edu">
+        <li>
+          <time>2023 - sekarang</time>
+          <h3>Universitas Pamulang</h3>
+          <p>Teknik Informatika</p>
+        </li>
+
+        <li>
+          <time>2018 - 2021</time>
+          <h3>SMAN 57 Jakarta</h3>
+          <p>Ilmu Pengetahuan Sosial</p>
+        </li>
+      </ul>
+
+    </section>
+
+    <!-- PROYEK -->
+    <section id="proyek">
+
+      <h2>Proyek</h2>
+
+      <div class="bento">
+
+        <!-- PROYEK 1 -->
+        <article class="p big">
+          <img
+            src="images/Dakara.png"
+            alt="Tampilan aplikasi inventory Dakara"
+            loading="lazy"
+          >
+
+          <div>
+            <h3>Aplikasi Inventory</h3>
+
+            <p>
+              Sistem untuk membantu pencatatan bahan baku dan pemantauan persediaan
+              di Dakara Coffee and Tea. Proyek ini berfokus pada kebutuhan
+              operasional internal, bukan transaksi penjualan.
+            </p>
+
+            <small>PHP, CSS, JavaScript, MySQL</small>
+          </div>
+        </article>
+
+        <!-- PROYEK 2 -->
+        <article class="p">
+          <img
+            src="images/Spk.png"
+            alt="Tampilan sistem pendukung keputusan karyawan terbaik"
+            loading="lazy"
+          >
+
+          <div>
+            <h3>SPK Karyawan Terbaik</h3>
+
+            <p>
+              Aplikasi pendukung keputusan yang mengolah penilaian berdasarkan
+              kriteria untuk membantu proses pemilihan karyawan terbaik.
+            </p>
+
+            <small>PHP, CSS, JavaScript</small>
+          </div>
+        </article>
+
+        <!-- PROYEK 3 -->
+        <article class="p">
+          <img
+            src="images/Signature%20english.png"
+            alt="Tampilan website Signature English"
+            loading="lazy"
+          >
+
+          <div>
+            <h3>Company Profile</h3>
+
+            <p>
+              Website informasi untuk memperkenalkan program dan layanan
+              Signature English agar informasi lebih mudah diakses.
+            </p>
+
+            <small>HTML, CSS, JavaScript</small>
+          </div>
+        </article>
+
+        <!-- PROYEK 4 -->
+        <article class="p wide">
+          <img
+            src="images/web.png"
+            alt="Tampilan website pribadi"
+            loading="lazy"
+          >
+
+          <div>
+            <h3>Website Pribadi</h3>
+
+            <p>
+              Website pribadi yang menjadi ruang untuk menampilkan karya,
+              pengalaman, dan perkembangan saya di bidang teknologi.
+            </p>
+
+            <small>HTML, CSS, JavaScript</small>
+          </div>
+        </article>
+
+        <!-- PROYEK 5 -->
+        <article class="p">
+          <img
+            src="images/AI.png"
+            alt="Tampilan Integrated AI Hub"
+            loading="lazy"
+          >
+
+          <div>
+            <h3>Integrated AI Hub</h3>
+
+            <p>
+              Platform eksperimen pengembangan perangkat lunak berbasis AI Agent.
+              Dirancang untuk membantu mengatur proyek dan alur kerja agen.
+              (Dalam tahap pengembangan.)
+            </p>
+
+            <small>Python, HTML, CSS, Ollama, API</small>
+          </div>
+        </article>
+
+        <!-- PROYEK 6 -->
+        <article class="p">
+          <img
+            src="images/penggaduan.png"
+            alt="Tampilan Sistem Pengaduan Warga"
+            loading="lazy"
+          >
+
+          <div>
+            <h3>Sistem Pengaduan Warga</h3>
+
+            <p>
+              Sistem pengaduan warga berbasis web dengan klasifikasi kategori
+              menggunakan algoritma Naive Bayes sebagai bagian dari
+              penelitian skripsi. (Dalam tahap pengembangan.)
+            </p>
+
+            <small>PHP, MySQL, HTML, CSS, JavaScript</small>
+          </div>
+        </article>
+
+        <!-- PROYEK 7 -->
+        <article class="p wide">
+          <img
+            src="images/kostku.png"
+            alt="Tampilan website KostKu"
+            loading="lazy"
+          >
+
+          <div>
+            <h3>KostKu — Pencarian Kost</h3>
+
+            <p>
+              Platform pencarian kost yang sedang saya kembangkan sebagai
+              proyek eksplorasi web application, mulai dari kebutuhan
+              pengguna hingga pengelolaan informasi kost.
+              (Dalam tahap pengembangan.)
+            </p>
+
+            <small>PHP, MySQL, HTML, CSS, JavaScript</small>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- PENGALAMAN -->
+    <section id="alur">
+
+      <h2>Pengalaman kerja</h2>
+
+      <ol class="steps">
+
+        <!-- PIZZA CARTEL -->
+        <li>
+          <time>2022 - 2023</time>
+
+          <div class="job">
+            <img
+              src="images/Pizza.jpeg"
+              alt="Suasana kerja di Pizza Cartel"
+              loading="lazy"
+            >
+
+            <div>
+              <h3>Pizza Cartel</h3>
+
+              <ul class="pts">
+                <li>
+                  Menyiapkan bahan dan mendukung proses produksi pizza sesuai
+                  kebutuhan operasional.
+                </li>
+
+                <li>
+                  Menjaga koordinasi dengan tim dan menyesuaikan diri dengan
+                  ritme kerja yang cepat.
+                </li>
+              </ul>
+
+              <ul class="mini">
+                <li>Baker</li>
+                <li>Kerja tim</li>
+                <li>Adaptabilitas</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+
+        <!-- ACTIVATE ASIA -->
+        <li>
+          <time>2023 - 2024</time>
+
+          <div class="job">
+            <img
+              src="images/asia.jpg"
+              alt="Kegiatan event bersama Activate Asia"
+              loading="lazy"
+            >
+
+            <div>
+              <h3>Activate Asia</h3>
+
+              <ul class="pts">
+                <li>
+                  Berkolaborasi dengan tim untuk mendukung kelancaran pelaksanaan event.
+                </li>
+
+                <li>
+                  Menjalankan tanggung jawab sesuai target dan waktu yang ditentukan.
+                </li>
+              </ul>
+
+              <ul class="mini">
+                <li>Kolaborasi</li>
+                <li>Sales</li>
+                <li>Target</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+
+        <!-- DAKARA COFFEE -->
+        <li>
+          <time>2024 - sekarang</time>
+
+          <div class="job">
+            <img
+              src="images/dakara1.jpeg"
+              alt="Suasana kerja di Dakara Coffee and Tea"
+              loading="lazy"
+            >
+
+            <div>
+              <h3>Dakara Coffee and Tea</h3>
+
+              <ul class="pts">
+                <li>
+                  Mendukung operasional harian kedai, termasuk persiapan dan pelayanan.
+                </li>
+
+                <li>
+                  Menyiapkan minuman dengan metode manual brew seperti V60,
+                  Japanese, dan Vietnam drip, serta minuman berbasis espresso.
+                </li>
+              </ul>
+
+              <ul class="mini">
+                <li>Kalibrasi</li>
+                <li>Manual brew</li>
+                <li>Latte art</li>
+              </ul>
+            </div>
+          </div>
+        </li>
+
+      </ol>
+
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section id="skill">
+
+      <h2>Teknologi &amp; tools</h2>
+
+      <ul class="tags">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>PHP</li>
+        <li>SQL</li>
+        <li>MySQL</li>
+        <li>Git dan GitHub</li>
+        <li>VS Code</li>
+        <li>XAMPP</li>
+        <li>Desain responsif</li>
+      </ul>
+
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="contact">
+
+      <h2>Mari terhubung.</h2>
+
+      <p>Saya terbuka untuk bertukar ide, belajar bersama, maupun kesempatan kolaborasi dan pengembangan karier di bidang teknologi.</p>
+
+      <div class="links">
+
+        <a
+          href="https://wa.me/6289618746710?text=Halo%2C%20dengan%20Adrian%3F"
+          target="_blank"
+          rel="noopener noreferrer"
+        >WhatsApp</a>
+
+        <a href="mailto:adrianmuhamad499@gmail.com">
+          Email
+        </a>
+
+        <a
+          href="https://github.com/MuhamadAdrian22"
+          target="_blank"
+          rel="noopener noreferrer"
+        >GitHub</a>
+
+        <a
+          href="https://www.linkedin.com/in/muhamad-adrian-8762892b7"
+          target="_blank"
+          rel="noopener noreferrer"
+        >LinkedIn</a>
+
+        <a
+          href="https://muhamadadrian22.github.io/Profil-Pribadi-1.1/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Presentasiku</a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    © <span id="yr"></span> Muhamad Adrian. Dibuat dengan rasa ingin tahu dan secangkir kopi.
+  </footer>
+
 </body>
 </html>

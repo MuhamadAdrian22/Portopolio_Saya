@@ -138,3 +138,44 @@ h2{display:inline-block;padding-bottom:10px;border-bottom:3px solid var(--blue);
 .p.big small{color:inherit;opacity:.85}
 .photo{border-radius:0;clip-path:polygon(0 0,calc(100% - 40px) 0,100% 40px,100% 100%,40px 100%,0 calc(100% - 40px))}
 .photo img{border-radius:0;filter:grayscale(.25) contrast(1.05)}
+
+/* ===== TEMA REEL: gelap, merah-oranye, huruf raksasa ala template video ===== */
+:root{--bg:#0b0b0c;--card:#141416;--ink:#f4f1ec;--mute:#9b9a98;--line:#2a2a2d;--blue:#e63e1c;--on-blue:#fff;--crema:#ff7a4d}
+:root[data-theme=light]{--bg:#f3efe8;--card:#fff;--ink:#111113;--mute:#5d5b57;--line:#d8d2c6;--blue:#d9381a;--on-blue:#fff;--crema:#ff7a4d}
+h1,h2,h3,.logo{font-family:"Anton","Instrument Sans",sans-serif;font-synthesis:none;letter-spacing:.01em}
+h2{display:block;border:0;padding:0;font-size:clamp(30px,5.4vw,76px);line-height:1;text-wrap:balance;max-width:18ch}
+em{font-style:normal;color:var(--blue)}
+.logo i{color:var(--blue)}
+.chip{background:var(--blue);color:#fff;font-weight:600;border-radius:3px}
+.hello{font:italic 400 clamp(28px,4.2vw,56px)/1 "Instrument Serif",serif;margin-bottom:4px}
+h1{font-size:clamp(46px,9.5vw,138px);line-height:.92;text-wrap:balance}
+.slogan{margin-top:18px;font-weight:500;color:var(--mute)}
+.lead{margin-top:10px}
+.hero{position:relative;isolation:isolate;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.mega{position:absolute;right:-2%;top:50%;transform:translateY(-55%);z-index:-1;white-space:nowrap;font:400 clamp(84px,19vw,290px)/.8 "Anton",sans-serif;color:var(--blue);pointer-events:none}
+.photo{justify-self:end;width:min(100%,460px);padding:0;background:none;clip-path:none;border-radius:0;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
+.photo img{filter:grayscale(.15) contrast(1.08)}
+.p h3::before{counter-increment:n;content:"0" counter(n) "  ";color:var(--blue)}
+.bento{counter-reset:n}
+.stats{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:clamp(12px,2vw,24px)}
+.stats li{border-top:3px solid var(--blue);padding-top:14px}
+.stats b{display:block;font:400 clamp(64px,10vw,130px)/.95 "Anton",sans-serif}
+.stats span{color:var(--mute)}
+.contact{background:var(--card);color:var(--ink);border-top:3px solid var(--blue)}
+.links a:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+@media(max-width:860px){.photo{justify-self:start}.mega{top:6%;right:auto;left:-1%;transform:none}}
+
+
+/* ===== Tambahan konten portofolio ===== */
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);font-weight:700;margin-bottom:12px}
+.approach>h2{max-width:22ch}
+.approach-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:30px}
+.approach-card{padding:clamp(20px,3vw,30px);background:var(--card);border:1px solid var(--line);border-top:3px solid var(--blue);min-height:220px}
+.approach-number{display:block;color:var(--blue);font:400 clamp(34px,5vw,54px)/1 "Anton","Instrument Sans",sans-serif;margin-bottom:24px}
+.approach-card h3{font-size:clamp(19px,2vw,25px);margin-bottom:10px}
+.approach-card p{font-size:.94em;color:var(--mute)}
+.availability{display:flex;align-items:center;gap:9px;margin-top:24px;color:var(--mute);font-size:.9rem}
+.availability-dot{width:9px;height:9px;border-radius:50%;background:#48b879;box-shadow:0 0 0 4px rgba(72,184,121,.14);animation:availability-pulse 2s ease-in-out infinite}
+@keyframes availability-pulse{50%{box-shadow:0 0 0 8px rgba(72,184,121,0)}}
+@media(max-width:760px){.approach-grid{grid-template-columns:1fr}.approach-card{min-height:0}}
+@media(prefers-reduced-motion:reduce){.availability-dot{animation:none}}
